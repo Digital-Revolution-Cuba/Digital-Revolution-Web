@@ -40,7 +40,7 @@ jobs:
 
       # ── Core pages to audit ──────────────────────────────────────────────
       - name: Run Lighthouse — Home
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             ${{ steps.url.outputs.target }}/
@@ -54,7 +54,7 @@ jobs:
           runs: 1
 
       - name: Assert Lighthouse thresholds
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: ${{ steps.url.outputs.target }}/
           runs: 1
